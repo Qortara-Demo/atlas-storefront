@@ -23,4 +23,4 @@ Open http://127.0.0.1:4200. Browse the fictional catalog, adjust cart quantities
 - [Governance](GOVERNANCE.md), [security](SECURITY.md) and [repository preparation](docs/governance-preparation.md).
 - Companion: [atlas-commerce-api](https://github.com/Qortara-Demo/atlas-commerce-api).
 
-Changes must keep the README, architectural owners, ADRs, tests and applicable issue records consistent. Existing public standard-runner CI runs application tests; native Qortara checks and owner policy acceptance remain outstanding ([#1](https://github.com/Qortara-Demo/atlas-storefront/issues/1)). Public visibility is not a license grant or permission to expose sensitive evidence.
+Changes must keep the README, architectural owners, ADRs, tests and applicable issue records consistent. Existing public standard-runner CI runs application tests; full Qortara qualification and acceptance of the proposed governance procedures remain outstanding ([#1](https://github.com/Qortara-Demo/atlas-storefront/issues/1)). Public visibility is not a license grant or permission to expose sensitive evidence.

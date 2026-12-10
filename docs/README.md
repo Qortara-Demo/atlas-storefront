@@ -11,4 +11,4 @@ Start from the [root architecture index](../ARCHITECTURE_INDEX.md). This registe
 | Outstanding application work | [Backlog](backlog.md) and [live issues](https://github.com/Qortara-Demo/atlas-storefront/issues) |
 | Governance preparation and recurring maintenance | [Preparation record](governance-preparation.md), [GOVERNANCE.md](../GOVERNANCE.md), [SECURITY.md](../SECURITY.md) |
 
-Architecture acceptance, actor authority and native Qortara qualification remain NOT_ESTABLISHED.
+The accountable governance and security owner is Kevin Knapp, as identified in GOVERNANCE.md and SECURITY.md. Architecture acceptance, authenticated agent-principal authority and full Qortara qualification remain NOT_ESTABLISHED.
