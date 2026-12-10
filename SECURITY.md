@@ -1,11 +1,10 @@
 # Security policy
 
 ## Reporting vulnerabilities
-The private vulnerability reporting channel is NOT_ESTABLISHED.
-Do not publish sensitive vulnerability details in an issue.
+Proposed confidential reporting: privately contact team@mythologiq.studio or krknapp@gmail.com; do not post sensitive findings, secrets or customer data in public issues. No real customer or payment data belongs in Atlas.
 
 ## Response
-The incident triage owner and responsible disclosure process are NOT_ESTABLISHED.
+Kevin Knapp, reachable via team@mythologiq.studio or krknapp@gmail.com, owns security triage and response for the demo. Proposed procedure: assess, contain, remediate, retest and disclose only non-sensitive details with owner approval.
 
 ## Supported versions
-Supported versions and the security-fix policy are NOT_ESTABLISHED.
+Proposed support boundary: only the current demo default branch and explicitly identified demo releases are maintained on a best-effort basis. No production SLA, real commerce, payments, customer data or external service deployment is authorized.
